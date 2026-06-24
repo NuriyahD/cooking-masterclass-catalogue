@@ -19,6 +19,10 @@
         R{{ course.price }}
       </p>
 
+      <p class="availabiliity">
+        {{ course.availability }}
+      </p>
+
       <button @click="$emit('toggleWishlist', course)">
         {{ saved ? 'Remove from Wishlist' : 'Save to Wishlist' }}
       </button>
@@ -51,10 +55,14 @@ img {
   padding: 15px;
 }
 
+p, h3{
+  color: rgba(0, 0, 0, 0.784);
+}
+
 .price {
   font-size: 20px;
   font-weight: bold;
-  color: darkolivegreen;
+  color: rgb(115, 153, 49);
   padding: 5px;
 }
 
